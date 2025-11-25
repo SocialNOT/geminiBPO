@@ -1,0 +1,5 @@
+{
+  "name": "BPO QA Analyst AI",
+  "description": "A professional BPO Quality Assurance application that uses Gemini 2.5 Flash to analyze call audio files, providing scores, transcripts, and actionable coaching points.",
+  "requestFramePermissions": []
+}
